@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Итоговый проект: лендинг</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Courier , monospace
+  
+    }
+
+    /* Навигация фиксированная сверху */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgb(0, 0, 0);
+      padding: 20px 20px;
+      text-align: center;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 20px;
+    }
+
+
+    /* Каждый экран */
+    section {
+      height: 1080px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 0p 20px;
+    }
+
+    h1 {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+       font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 25px;
+      max-width: 800px;
+      line-height: 1.5;
+    }
+
+    ul {
+      font-size: 25px;
+      line-height: 1.5;
+    }
+
+    .grid-container {
+       display: grid;
+       grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+       gap: 20px;
+       padding: 20px;
+    }
+
+    /* Цвета для каждого экрана */
+    #screen1 { background: #F580AF; }
+    #screen2 { background: #FF9FC6; }
+    #screen3 { background: #FFB9D5; }
+    #screen4 { background: #FFD2E4; }
+    #screen5 { background: #FFE8F1; }
+
+    /* Кнопка */
+    .button {
+      margin-top: 40px;
+      padding: 15px 40px;
+      background: #000000;
+      color: white;
+      text-decoration: none;
+      border-radius: 40px;
+      font-size: 25px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Фиксированная навигация -->
+  <nav>
+    <a href="#screen1">Главная</a>
+    <a href="#screen2">О Буддизме</a>
+    <a href="#screen3">О карме</a>
+    <a href="#screen4">Работы</a>
+    <a href="#screen5">Контакты</a>
+  </nav>
+
+  <!-- Экран 1 -->
+  <section id="screen1">
+    <h1>Буддизм: Искусство жить осознанно</h1>
+    <p>Откройте для себя путь к внутренней гармонии,<br> мудрости и состраданию — практическое учение,<br> меняющее жизнь через личный опыт.</p>
+    <a href="#screen5" class="button">Подробнее</a>
+    <img src="images/klipartz.com.png" alt="Лотос", style="width: 300px; height: 300px;">
+  </section>
+
+  <!-- Экран 2 -->
+  <section id="screen2">
+    <h1>О нас</h1>
+    <p>Буддизм — это глубинная система самопознания и духовного развития, возникшая более 2500 лет назад в Индии.
+       Основатель учения,<strong> Сиддхартха Гаутама</strong>, после многих лет поисков достиг Пробуждения и стал известен как Будда — «Пробуждённый» или «Просветлённый».
+       <img src="images/pngtree-pink-rose-flower-generative-ai-png-image_11926614.png" alt="Цветок"> <br>
+       В отличие от теистических религий, буддизм не требует слепой веры в божество. Это практический путь, который предлагает методы для: 
+  <ul>
+   <li>Понимания природы своего ума;</li>
+   <li>Прекращения страданий дуккхи;</li>
+   <li>Достижения состояния нирваны;</li>
+ </ul>
+  </p>
+  </section>
+
+  <!-- Экран 3 -->
+  <section id="screen3"
+  section class="grid-container">
+      <img src="images/free-png.ru-42.png" alt="Будда", style="width: 500px; height: 500px;"> 
+    <h1>Карма<br> и<br> перерождение
+    </h1>
+    <p>Карма в буддизме — это не судьба или наказание, а естественный закон причины и следствия:<br>
+       ✓ Каждое намеренное действие тела, речи и ума создаёт отпечаток;<br>
+       ✓ Эти отпечатки созревают в соответствующие последствия;<br>
+       ✓ <strong>«Мы пожинаем то, что посеяли»</strong> — в этой или будущих жизнях; </p>
+  </section>
+
+  <!-- Экран 4 -->
+  <section id="screen4">
+    <h1>Как начать практику?</h1>
+    <p>1.Изучайте основы — читайте проверенные источники;<br>
+       2. Найдите сообщество — буддийский центр или группу медитации;<br>
+       3. Начните с медитации — 10 минут в день наблюдения за дыханием;<br>
+       4.Применяйте этику — начните с осознанной речи и ненасилия;<br>
+       5. Будьте терпеливы — духовный путь требует времени и постоянства;</p>
+  </section>
+
+  <!-- Экран 5 -->
+  <section id="screen5">
+    <h1>«Тысячи свечей можно зажечь от единственной свечи,<br> и жизнь её не станет короче.<br>Счастья не уменьшается, когда им делишься.»</h1> <br>
+    <h2><i>— Приписывается Будде</i></h2>
+    <p>Хотите глубже изучить практику?<br>
+       Мы подготовили для вас подборку ресурсов для первых шагов в медитации и изучении буддизма.</p>
+    <a href="https://t.me/sorry_ne_v_seti" class="button">Подробности</a>
+    <img src="images/klipartz.com.png" alt="Лотос", style="width: 300px; height: 300px;">
+  </section>
+
+</body>
+</html>
